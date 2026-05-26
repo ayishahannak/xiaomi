@@ -140,3 +140,30 @@ background-color: transparent;
 .text-secondary{
     color: grey;
 }
+.tab-content .first-row img{
+    transform: scale(1);
+    transition: all ease-in-out 0.5s;
+} 
+
+.tab-content .first-row:hover img{
+    transform: scale(1.1);
+    
+}
+.footer-mi ul > li {
+list-style: none;
+padding-bottom: 10px;
+white-space: nowrap;
+}
+.footer-mi ul > li >a{
+    color: gray;
+    text-decoration: none;
+    
+}
+ .footer-svg svg{
+    height: 50px;
+    width: 25px;
+    color: white;
+   margin-right:20px;
+   margin-bottom: 10px;
+   
+ }
